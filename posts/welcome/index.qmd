@@ -1,0 +1,19 @@
+---
+title: "Welcome to my blog"
+description: "Why I started this site and what I plan to write about."
+date: 2026-10-01
+categories: [news]
+image: ../../images/profile.svg
+---
+
+Welcome! I'm a PhD student and I'll use this blog to share research updates, paper summaries,
+and notes on tools and methods I find useful.
+
+## What to expect
+
+- Short write-ups of new papers
+- Notes from conferences and workshops
+- Tutorials on things I've had to figure out
+
+> To add a new post, create a folder in `posts/` with an `index.qmd` file — it will appear
+> on the Blog page automatically.

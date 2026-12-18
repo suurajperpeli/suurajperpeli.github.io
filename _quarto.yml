@@ -1,0 +1,51 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Your Name"
+  description: "PhD student — research, publications and updates."
+  site-url: "https://suurajperpeli.github.io"
+  repo-url: "https://github.com/suurajperpeli/suurajperpeli.github.io"
+  navbar:
+    background: "#f0eeeb"
+    foreground: "#000000"
+    title: "Your Name"
+    right:
+      - text: "About"
+        href: index.qmd
+      - text: "Blog"
+        href: blog.qmd
+      - text: "Publications"
+        href: publications.qmd
+      - icon: github
+        href: https://github.com/suurajperpeli
+        aria-label: GitHub
+      - icon: rss
+        href: blog.xml
+        aria-label: RSS feed
+  page-footer:
+    background: "#000000"
+    left: "© 2026 Your Name"
+    center:
+      - icon: github
+        href: https://github.com/suurajperpeli
+      - icon: linkedin
+        href: https://www.linkedin.com/in/YOUR-LINKEDIN
+      - icon: mortarboard-fill
+        href: https://scholar.google.com/citations?user=YOUR-ID
+      - icon: envelope
+        href: mailto:you@university.edu
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme: [lux, styles.scss]
+    css: styles.css
+    toc: true
+    grid:
+      body-width: 1000px
+      margin-width: 250px
+
+execute:
+  freeze: auto

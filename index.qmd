@@ -1,0 +1,51 @@
+---
+title: "Your Name"
+subtitle: "PhD Student · Your Department · Your University"
+toc: false
+about:
+  template: trestles
+  image: images/profile.svg
+  image-shape: rectangle
+  image-width: 14em
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/suurajperpeli
+    - icon: mortarboard-fill
+      text: Scholar
+      href: https://scholar.google.com/citations?user=YOUR-ID
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/YOUR-LINKEDIN
+    - icon: envelope
+      text: Email
+      href: mailto:you@university.edu
+    - icon: file-earmark-person
+      text: CV
+      href: cv.pdf
+---
+
+Hi! I'm a PhD student at **Your University**, supervised by **Prof. Supervisor Name**.
+My research focuses on *your research area* — briefly describe the problems you work on
+and why they matter, in two or three sentences.
+
+This site is where I share my work: research updates, notes and blog posts, and a list of my publications.
+
+## Research interests
+
+- Topic one
+- Topic two
+- Topic three
+
+## Education
+
+**PhD in Your Field** · Your University · 2024 – present
+
+**MSc in Your Field** · Previous University · 2022 – 2024
+
+**BSc in Your Field** · Previous University · 2019 – 2022
+
+## News
+
+- **Dec 2026** — Paper accepted at *Conference Name*! See [the post](posts/first-paper-accepted/index.qmd).
+- **Oct 2026** — Started this website.

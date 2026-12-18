@@ -1,0 +1,4 @@
+# Options shared by every blog post
+freeze: true
+title-block-banner: false
+author: "Your Name"

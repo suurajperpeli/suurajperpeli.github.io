@@ -1,0 +1,17 @@
+---
+title: "Blog"
+subtitle: "Research updates, notes and things I'm learning along the way."
+toc: false
+listing:
+  contents: posts
+  sort: "date desc"
+  type: grid
+  grid-columns: 3
+  categories: true
+  sort-ui: false
+  filter-ui: true
+  fields: [image, date, title, description, categories, reading-time]
+  feed: true
+page-layout: full
+title-block-banner: false
+---

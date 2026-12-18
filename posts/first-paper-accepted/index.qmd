@@ -1,0 +1,16 @@
+---
+title: "First paper accepted!"
+description: "A short summary of our paper and what comes next."
+date: 2026-12-10
+categories: [research, publications]
+---
+
+Our paper **"Title of Your Paper"** has been accepted at *Conference Name 2027*.
+
+## The idea in one paragraph
+
+Summarise the problem, your approach and the main result here.
+
+## What's next
+
+Describe the follow-up work. The full reference is on the [Publications](../../publications.qmd) page.

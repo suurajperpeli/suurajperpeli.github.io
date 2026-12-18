@@ -1,0 +1,48 @@
+---
+title: "Publications"
+subtitle: "Peer-reviewed papers, preprints and talks. * denotes equal contribution."
+toc: true
+---
+
+## 2026
+
+::: {.pub}
+[Title of Your Paper]{.pub-title}<br>
+**Your Name**, Co-Author One, Supervisor Name<br>
+[Conference Name 2027]{.pub-venue}
+
+[[PDF](https://arxiv.org/)  [Code](https://github.com/)  [BibTeX](#bib-paper1)]{.pub-links}
+:::
+
+::: {.pub}
+[Title of a Preprint]{.pub-title}<br>
+Co-Author One\*, **Your Name**\*, Supervisor Name<br>
+[arXiv preprint, 2026]{.pub-venue}
+
+[[arXiv](https://arxiv.org/)  [Code](https://github.com/)]{.pub-links}
+:::
+
+## 2025
+
+::: {.pub}
+[Title of a Workshop Paper]{.pub-title}<br>
+**Your Name**, Supervisor Name<br>
+[Workshop on Something @ Conference 2025]{.pub-venue}
+
+[[PDF](https://arxiv.org/)  [Poster](#)]{.pub-links}
+:::
+
+## Talks
+
+- **Talk title** — Seminar / Conference, City, 2026 [[Slides](#)]{.pub-links}
+
+## BibTeX {#bib-paper1}
+
+```bibtex
+@inproceedings{yourname2027title,
+  title     = {Title of Your Paper},
+  author    = {Your Name and Co-Author One and Supervisor Name},
+  booktitle = {Conference Name},
+  year      = {2027}
+}
+```
